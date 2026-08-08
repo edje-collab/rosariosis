@@ -41,4 +41,4 @@ services:
       PGPASSWORD: rosariopwd
       PGDATABASE: rosariosis
       ROSARIOSIS_YEAR: 2026
-#      ROSARIOSIS_LANG: 'es_ES'
+      ROSARIOSIS_LANG: 'fr_FR'
