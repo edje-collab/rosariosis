@@ -10,7 +10,7 @@ Minimum requirements: [Docker](https://www.docker.com/) & Git working.
 You can pull the image from [DockerHub](https://hub.docker.com/r/rosariosis/rosariosis) or:
 
 ```bash
-git clone https://gitlab.com/francoisjacquet/docker-rosariosis.git
+git clone https://gitlab.com/edje-collab/docker-rosariosis.git
 cd docker-rosariosis
 docker build -t rosariosis .
 ```
